@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portablebag - Pedido Personalizado</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background-color: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 100%; max-width: 500px; }
+        h1 { color: #333; text-align: center; }
+        form div { margin-bottom: 1rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 0.5rem; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #007bff; color: white; padding: 0.75rem; border: none; border-radius: 4px; cursor: pointer; width: 100%; font-size: 1rem; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Portablebag</h1>
+        <h2>Solicitud de Pedido</h2>
+        <form action="procesarPedido" method="POST">
+            <div>
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div>
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="tipoMaleta">Tipo de Maleta:</label>
+                <select id="tipoMaleta" name="tipoMaleta">
+                    <option value="Touring">Maleta Touring (Grande)</option>
+                    <option value="Sport">Maleta Sport (Mediana)</option>
+                    <option value="Urbana">Maleta Urbana (Pequeña)</option>
+                </select>
+            </div>
+            <div>
+                <label for="personalizacion">Descripción de la Personalización:</label>
+                <textarea id="personalizacion" name="personalizacion" placeholder="Ej: Logo rojo..."></textarea>
+            </div>
+            <button type="submit">Enviar Solicitud</button>
+        </form>
+    </div>
+</body>
+</html>
